@@ -24,8 +24,8 @@ This repository holds documentation only.
 
 In Mermaid Flow, each workflow is drawn as a flowchart and written in plain
 text. An AI agent runs it on our cloud engine, following the instructions in
-each step and using only the services you connect to it. Runs start on demand,
-on a schedule or by webhook.
+each step and using the services you connect to it. Runs start on demand, on a
+schedule or by webhook.
 
 Mermaid Flow MCP lets your AI assistant build, start and fix these workflows. It
 works in tandem with the visual editor, where every change and run shows up
