@@ -14,8 +14,6 @@ visual environment for building and running agentic workflows.
 
 ¹ Or use a Mermaid personal access token as `Authorization: Bearer <token>`.
 
-This repository holds documentation only.
-
 > Looking for diagrams? The separate
 > [Mermaid MCP Server](https://mermaid.ai/docs/ai/mcp-server) creates and
 > renders Mermaid diagrams.
